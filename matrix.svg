@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="295" viewBox="0 0 520 295">
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 13px;
+      fill: #00ff41;
+      white-space: pre;
+    }
+  </style>
+  <text x="15" y="25">      .-------------------------------------.</text>
+  <text x="15" y="41">     /  .---------------------------------.  \</text>
+  <text x="15" y="57">    |  |                                   |  |</text>
+  <text x="15" y="73">    |  |  &gt; Wake up, Neo...                |  |</text>
+  <text x="15" y="89">    |  |  &gt; The Matrix has you...          |  |</text>
+  <text x="15" y="105">    |  |  &gt; Follow the white rabbit.       |  |</text>
+  <text x="15" y="121">    |  |                                   |  |</text>
+  <text x="15" y="137">    |  |  &gt; Knock, knock, Neo.             |  |</text>
+  <text x="15" y="153">    |  |                                   |  |</text>
+  <text x="15" y="169">    |  '---------------------------------'  |</text>
+  <text x="15" y="185">     \_________________[o]________________/</text>
+  <text x="15" y="201">                  _____|_|_____</text>
+  <text x="15" y="217">                 /_____________\</text>
+  <text x="15" y="233">      .-----------------------------------.     .----.</text>
+  <text x="15" y="249">     /  [][][][][][][][][][][][][][][][]   \   /  ||  \</text>
+  <text x="15" y="265">    /   [][][][][][][][][][][][][][][][]    \  |  ||  |</text>
+  <text x="15" y="281">   '-----------------------------------------' \______/</text>
+</svg>
